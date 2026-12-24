@@ -26,12 +26,15 @@ ya pack -a AdithyanA2005/nord
 
 ## ⚙️ Usage
 
-To set it as your dark flavor, change the content of your `theme.toml` to:
+To use Nord in both dark and light modes, change the content of your `theme.toml` to:
 
 ```toml
 [flavor]
 dark = "nord"
+light = "nord"
 ```
+
+If you only want Nord in dark mode, omit the `light` line. On recent Yazi versions, themes are switched automatically based on the terminal's dark/light mode, so setting both ensures the flavor always activates.
 
 Make sure your `theme.toml` doesn't contain anything other than `[flavor]`, unless you want to override certain styles of this flavor.
 
